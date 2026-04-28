@@ -1,62 +1,62 @@
 # Morse Code Benchmark
 
-Benchmark que compara a decodificação de código Morse entre:
-- **Java nativo**: implementação manual
+Benchmark comparing Morse code decoding between:
+- **Native Java**: manual implementation
 - **LLM**: Gemini via LangChain4j
 
-## Pré-requisitos
+## Prerequisites
 
 - Java 17+
-- Chave da API do Gemini
+- Gemini API Key
 
-## Configuração
+## Setup
 
-Crie um arquivo `.env` na raiz do projeto:
+Create a `.env` file in the project root:
 
 ```bash
 cp .env.example .env
-# Edite o .env e cole sua chave
+# Edit .env and paste your key
 ```
 
-Ou defina a variável de ambiente:
+Or set the environment variable:
 
 ```bash
-export GEMINI_API_KEY="sua_chave_aqui"
+export GEMINI_API_KEY="your_key_here"
 ```
 
-Obtenha a chave em: https://aistudio.google.com/app/apikey
+Get your key at: https://aistudio.google.com/app/apikey
 
-## Compilar e Rodar
+## Build and Run
 
 ```bash
-# Compilar
+# Compile
 ./gradlew compileJava
 
-# Executar
+# Run
 ./gradlew run
 ```
 
-Ou com Java direto:
+Or with Java directly:
 ```bash
 JAVA_HOME=/path/to/java17 ./gradlew run
 ```
 
-## Saída
+## Output
 
-O benchmark mostra para cada frase:
-- Tempo de execução (ms)
-- Resultado da decodificação
-- Se acertou o resultado esperado
+The benchmark shows for each phrase:
+- Execution time (ms)
+- Decoded result
+- Whether it matches the expected result
 
-E no final, um resumo com:
-- Tempo total Java vs LLM
-- Taxa de acerto
+And at the end, a summary with:
+- Total time Java vs LLM
+- Accuracy rate
 - Speedup
 
-## Resultados
+## Results
 
-### Execução Java vs LLM
+### Java vs LLM Execution
 
-![Java Morse Decoder](assets/example.png)
+![Example](assets/example.png)
 
-![LLM Morse Decoder](assets/resume.png)
+![Resume](assets/resume.png)
