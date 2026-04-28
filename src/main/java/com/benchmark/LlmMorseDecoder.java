@@ -10,7 +10,7 @@ public class LlmMorseDecoder {
     public LlmMorseDecoder(String apiKey) {
         this.model = GoogleAiGeminiChatModel.builder()
                 .apiKey(apiKey)
-                .modelName("gemini-2.5-flash-lite")
+                .modelName("gemini-2.5-flash")
                 .build();
     }
 

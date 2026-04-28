@@ -72,7 +72,7 @@ public class MorseDecoder {
         for (int i = 0; i < upper.length(); i++) {
             char c = upper.charAt(i);
             if (c == ' ') {
-                result.append("  ");
+                result.append("       ");
             } else {
                 String morse = CHAR_TO_MORSE.get(c);
                 result.append(morse != null ? morse : "?");
