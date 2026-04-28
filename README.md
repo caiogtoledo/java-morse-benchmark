@@ -52,3 +52,11 @@ E no final, um resumo com:
 - Tempo total Java vs LLM
 - Taxa de acerto
 - Speedup
+
+## Resultados
+
+### Execução Java vs LLM
+
+![Java Morse Decoder](assets/example.png)
+
+![LLM Morse Decoder](assets/resume.png)
