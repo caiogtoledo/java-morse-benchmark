@@ -1,0 +1,26 @@
+plugins {
+    id 'application'
+}
+
+group = 'com.benchmark'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'dev.langchain4j:langchain4j:1.0.0'
+    implementation 'dev.langchain4j:langchain4j-google-ai-gemini:1.0.0-beta5'
+    implementation 'org.slf4j:slf4j-simple:2.0.16'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+application {
+    mainClass = 'com.benchmark.Main'
+}
+
